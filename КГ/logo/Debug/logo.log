@@ -1,0 +1,2 @@
+﻿  Source.cpp
+D:\Projects\Komp_gr\logo\Source.cpp(1,10): error C1083: Не удается открыть файл включение: gl\glut.h: No such file or directory,

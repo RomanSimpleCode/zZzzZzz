@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\Projects\Komp_gr\lab5\Source.cpp(266,6): warning C4101: mod: неиспользованная локальная переменная
+  lab5.vcxproj -> D:\Projects\Komp_gr\Debug\lab5.exe

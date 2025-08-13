@@ -1,0 +1,6 @@
+﻿  Source.cpp
+C:\Users\speci\OneDrive\Рабочий стол\8 семестр\ЗИ\лаб_4\lab_4\lab_4\Source.cpp(9,19): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\8 семестр\ЗИ\лаб_4\lab_4\lab_4\Source.cpp(10,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\8 семестр\ЗИ\лаб_4\lab_4\lab_4\Source.cpp(31,19): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\8 семестр\ЗИ\лаб_4\lab_4\lab_4\Source.cpp(32,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  lab_4.vcxproj -> C:\Users\speci\OneDrive\Рабочий стол\8 семестр\ЗИ\лаб_4\lab_4\x64\Debug\lab_4.exe

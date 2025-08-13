@@ -1,0 +1,9 @@
+﻿Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutInit в функции main.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutInitDisplayMode в функции main.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutInitWindowPosition в функции main.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutInitWindowSize в функции main.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutMainLoop в функции main.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutCreateWindow в функции main.
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ glutDisplayFunc в функции main.
+glut32.lib : warning LNK4272: тип компьютера библиотеки "x86" конфликтует с типом целевого компьютера "x64"
+D:\Projects\Komp_gr\x64\Debug\Komp_gr.exe : fatal error LNK1120: неразрешенных внешних элементов: 7

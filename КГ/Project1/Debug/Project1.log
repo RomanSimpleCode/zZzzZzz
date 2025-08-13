@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\Projects\Komp_gr\Project1\Source.cpp(2,10): warning C4067: непредвиденные лексемы за директивой препроцессора, требуется newline
+D:\Projects\Komp_gr\Project1\Source.cpp(82,1): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Project1.vcxproj -> D:\Projects\Komp_gr\Debug\Project1.exe

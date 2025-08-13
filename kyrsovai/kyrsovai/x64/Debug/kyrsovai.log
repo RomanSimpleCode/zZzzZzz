@@ -1,0 +1,18 @@
+﻿  functionsG.cpp
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.h(2,9): warning C4068: неизвестная прагма "on"
+  (компиляция исходного файла "functionsG.cpp")
+  
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.cpp(26,19): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.cpp(61,20): warning C4244: /=: преобразование "double" в "float", возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.cpp(75,28): warning C4244: -=: преобразование "double" в "float", возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.cpp(107,27): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.cpp(108,29): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  functionsH.cpp
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsH.cpp(54,51): warning C4244: =: преобразование "const int" в "float", возможна потеря данных
+  Source.cpp
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\functionsG.h(2,9): warning C4068: неизвестная прагма "on"
+  (компиляция исходного файла "Source.cpp")
+  
+C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\kyrsovai\Source.cpp(56,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Создание кода...
+  kyrsovai.vcxproj -> C:\Users\speci\OneDrive\Рабочий стол\kyrsovai\x64\Debug\kyrsovai.exe

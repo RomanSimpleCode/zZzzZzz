@@ -1,0 +1,12 @@
+﻿  Source.cpp
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(9,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(10,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(11,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(25,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(26,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(38,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(39,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(51,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(72,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\Haletski\Source.cpp(86,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Haletski.vcxproj -> C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\Haletski\x64\Debug\Haletski.exe

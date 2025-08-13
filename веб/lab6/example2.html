@@ -1,0 +1,155 @@
+<!doctype html>
+<html>
+<head>
+    <title>Пр. 2</title>
+    <meta charset="UTF-8">
+    <link href="style.css" rel="stylesheet" type="text/css">
+	<link href="reset.csss" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="tabs">
+                <a href=""><span class="active">Новые</span></a>
+                <a href=""><span>Старые</span></a>
+                <a href=""><span>Теги</span></a>
+                <a href=""><span>Добавить</span></a>
+            </div>
+            <div class="content">
+            </div>
+        </div>
+    </main>
+    <footer>
+    </footer>
+    <script src="http://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script>
+        var main = function (toDoObjects) {
+            "use strict";
+
+            var toDos = toDoObjects.map(function (toDo) {
+                return toDo.description;
+            });
+
+            $(".tabs a span").toArray().forEach(function (element) {
+                $(element).on("click", function () {
+                    var $element = $(element),
+                        $content;
+                    $(".tabs a span").removeClass("active");
+                    $element.addClass("active");
+                    $("main .content").empty();
+
+                    if ($element.parent().is(":nth-child(1)")) {
+                        $content = $("<ul>");
+                        for (var i = toDos.length - 1; i >= 0; i--) {
+                            $content.append($("<li>").text(toDos[i]));
+                        }
+                    } else if ($element.parent().is(":nth-child(2)")) {
+                        $content = $("<ul>");
+                        toDos.forEach(function (todo) {
+                            $content.append($("<li>").text(todo));
+                        });
+                    } else if ($element.parent().is(":nth-child(3)")) {
+                        console.log("Щелчок на вкладке Теги");
+                        var organizeByTags = function (toDoObjects) {
+                            var tags = [];
+                            toDoObjects.forEach(function (toDo) {
+                                toDo.tags.forEach(function (tag) {
+                                    if (tags.indexOf(tag) === -1) {
+                                        tags.push(tag);
+                                    }
+                                });
+                            });
+                            var tagObjects = tags.map(function (tag) {
+                                var toDosWithTag = [];
+                                toDoObjects.forEach(function (toDo) {
+                                    if (toDo.tags.indexOf(tag) !== -1) {
+                                        toDosWithTag.push(toDo.description);
+                                    }
+                                });
+                                return { "name": tag, "toDos": toDosWithTag };
+                            });
+                            return tagObjects; // Возвращает результат
+                        };
+                        var tagObjects = organizeByTags(toDoObjects); // Вызывает функцию и сохраняет результат
+                        tagObjects.forEach(function (tag) {
+                            var $tagName = $("<h3>").text(tag.name),
+                                $content = $("<ul>");
+                            tag.toDos.forEach(function (description) {
+                                var $li = $("<li>").text(description);
+                                $content.append($li);
+                            });
+                            $("main .content").append($tagName);
+                            $("main .content").append($content);
+                        });
+
+                    } else if ($element.parent().is(":nth-child(4)")) {
+                        var $inputLabel = $("<p>").text("Новая задача: "),
+                            $input = $("<input>").addClass("description"),
+                            $tagLabel = $("<p>").text("Тэги: "),
+                            $tagInput = $("<input>").addClass("tags"),
+                            $button = $("<button>").text("+");
+
+                        $content = $("<div>");
+                        $content.append($inputLabel);
+                        $content.append($input);
+                        $content.append($tagLabel);
+                        $content.append($tagInput);
+                        $content.append($button);
+                        $button.on("click", function () {
+                            var description = $input.val(),
+                            // Разделение тегов по запятым
+                            tags = $tagInput.val().split(",");
+                            toDoObjects.push({ "description": description, "tags": tags });
+                            // Обновление списка задач
+                            toDos = toDoObjects.map(function (toDo) {
+                                return toDo.description;
+                            });
+
+                          
+                            $input.val("");
+                            $tagInput.val("");
+                        });
+
+                    }
+
+
+                    $("main .content").append($content);
+                    return false;
+                });
+            });
+            $(".tabs a:first-child span").trigger("click");
+        };
+
+        $(document).ready(function () {
+            var toDoObjects = [
+              {
+                "description": "Купить продукты",
+                "tags": [ "шопинг", "рутина" ]
+              },
+              {
+                "description": "Сделать несколько новых задач",
+                "tags": [ "писательство", "работа" ]
+              },
+              {
+                "description": "Подготовиться к лекции в понедельник",
+                "tags": [ "работа", "преподавание" ]
+              },
+              {
+                "description": "Ответить на электронные письма",
+                "tags": [ "работа" ]
+              },
+              {
+                "description": "Вывести Грейси на прогулку в парк",
+                "tags": [ "рутина", "питомцы" ]
+              },
+              {
+                "description": "Закончить писать книгу",
+                "tags": [ "писательство", "работа" ]
+              }
+            ];
+
+            main(toDoObjects);
+        });
+    </script>
+</body>
+</html>

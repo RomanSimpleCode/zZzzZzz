@@ -1,0 +1,1641 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(514,5): warning MSB8028: промежуточный каталог (Debug\) содержит файлы, которые используются совместно с другим проектом (FirstGameEngine.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  Source.cpp
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(13,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(549,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(549,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(561,82): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(561,70): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(573,82): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(573,70): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(585,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(585,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(594,82): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(594,70): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(603,82): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(603,70): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(616,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(616,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(628,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(628,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(640,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(640,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(652,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(652,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(666,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(666,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(678,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(678,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(691,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(691,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(704,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(704,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(719,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(719,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(731,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(731,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(774,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(774,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(817,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(817,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(833,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(833,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(841,23): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(851,23): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(861,23): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(874,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(874,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(880,22): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(890,22): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(900,22): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(915,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(915,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(960,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(960,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(972,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(972,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(995,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(995,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1018,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1018,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1047,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1047,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1060,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1060,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1083,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1083,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1088,21): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1106,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1106,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1122,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1122,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1138,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1138,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1155,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1155,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1172,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1172,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1181,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1191,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1191,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1200,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1210,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1210,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1218,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1227,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1227,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1235,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1244,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1244,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1252,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1261,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1261,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1270,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1280,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1280,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1287,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1296,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1296,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1305,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1315,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1315,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1334,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1334,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1353,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1353,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1372,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1372,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1391,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1391,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1410,93): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1410,81): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1431,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1431,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1444,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1444,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1459,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1459,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1474,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1474,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1490,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1490,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1506,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1506,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1527,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1527,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1532,20): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1548,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1548,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1564,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1564,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1580,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1580,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1596,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1596,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1612,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1612,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1628,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1628,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1644,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1644,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1669,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1669,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1691,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1691,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1710,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1710,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1732,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1732,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1755,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1755,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1775,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1775,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1789,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1789,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1812,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1812,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1825,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1825,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1840,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1840,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1855,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1855,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1871,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1871,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1887,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1887,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1911,91): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1911,79): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1916,20): warning C4018: <: несоответствие типов со знаком и без знака
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1935,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1935,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1951,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1951,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1967,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1967,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1983,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1983,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1999,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(1999,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2015,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2015,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2031,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2031,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2056,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2056,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2078,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2078,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2097,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2097,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2119,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2119,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2142,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2142,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2162,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2162,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2176,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2176,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2196,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2196,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2215,92): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\Projects\FirstGameEngine\FirstGameEngine\Source.cpp(2215,80): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+  FirstGameEngine.vcxproj -> D:\Projects\FirstGameEngine\Debug\First_lab.exe

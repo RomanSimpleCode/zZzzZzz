@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\Projects\FOOTBALL_MANAGER\Source.cpp(3,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\Projects\FOOTBALL_MANAGER\Source.cpp(38,14): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  FOOTBALL_MANAGER.vcxproj -> D:\Projects\XO\x64\Debug\FOOTBALL_MANAGER.exe

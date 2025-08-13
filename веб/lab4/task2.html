@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Текущая дата</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 50%;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #dddddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            margin-top: 10px;
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            text-decoration: none; /* Убираем подчеркивание текста */
+        }
+
+        .button:hover {
+            background-color: #45a049;
+        }
+
+        .return-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            text-decoration: none; /* Убираем подчеркивание текста */
+        }
+        .return-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th>День недели</th>
+        <th>Число и месяц</th>
+        <th>Год</th>
+    </tr>
+    <tr>
+        <td id="dayOfWeek"></td>
+        <td id="dateAndMonth"></td>
+        <td id="year"></td>
+    </tr>
+</table>
+
+<input type="text" id="newDate" placeholder="Введите новую дату (в формате DD.MM.YYYY)">
+<button class="button" onclick="changeDate()">Клик</button>
+
+<p>Дней до сессии: <input type="text" id="daysUntilJune8" readonly></p>
+
+<p>Памятная дата: <input type="text" id="memorableDate" placeholder="Введите памятную дату (в формате DD.MM.YYYY)"></p>
+<button class="button" onclick="calculateDaysSinceMemorableDate()">Вычислить дни</button>
+<p id="daysSinceMemorableDate"></p>
+
+<script>
+    var data = [0, 0, 0, 0];
+
+    // Массивы для дней недели и месяцев
+    const daysOfWeek = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
+    const months = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+
+    // Функция для отображения текущей даты
+    function displayCurrentDate() {
+        const currentDate = new Date();
+        var dayOfWeek = currentDate.getDay();
+        const date = currentDate.getDate();
+        const month = currentDate.getMonth();
+        const year = currentDate.getFullYear();
+
+        // Обновляем данные в массиве
+        data[0] = dayOfWeek;
+        data[1] = date;
+        data[2] = month;
+        data[3] = year;
+
+        // Выводим дату на страницу
+        document.getElementById('dayOfWeek').textContent = daysOfWeek[data[0]];
+        document.getElementById('dateAndMonth').textContent = data[1] + ' ' + months[data[2]];
+        document.getElementById('year').textContent = data[3];
+
+        // Вычисляем количество дней до 8 июня 2024 года
+        const june8 = new Date(2024, 5, 8);
+        const daysUntilJune8 = Math.ceil((june8 - currentDate) / (1000 * 60 * 60 * 24));
+        document.getElementById('daysUntilJune8').value = daysUntilJune8;
+    }
+
+    // Функция для изменения даты
+    function changeDate() {
+        const newDate = document.getElementById('newDate').value;
+        const [day, month, year] = newDate.split('.');
+
+        // Обновляем данные в массиве
+        data[0] = daysOfWeek[new Date(year, month - 1, day).getDay()];
+        data[1] = day;
+        data[2] = month - 1;
+        data[3] = year;
+
+        // Выводим обновленную дату на страницу
+        document.getElementById('dayOfWeek').textContent = data[0];
+        document.getElementById('dateAndMonth').textContent = data[1] + ' ' + months[data[2]];
+        document.getElementById('year').textContent = data[3];
+
+        // Вычисляем количество дней до 10 июня 2024 года
+        const june8 = new Date(2024, 5, 10);
+        const currentDate = new Date(data[3], data[2], data[1]);
+        const daysUntilJune8 = Math.ceil((june8 - currentDate) / (1000 * 60 * 60 * 24));
+        document.getElementById('daysUntilJune8').value = daysUntilJune8;
+    }
+
+    // Функция для вычисления количества дней между текущей датой и памятной датой
+    function calculateDaysSinceMemorableDate() {
+        const memorableDateInput = document.getElementById('memorableDate').value;
+        const [memorableDay, memorableMonth, memorableYear] = memorableDateInput.split('.');
+        const memorableDate = new Date(memorableYear, memorableMonth - 1, memorableDay);
+        const currentDate = new Date(data[3], data[2], data[1]);
+        const daysSinceMemorableDate = Math.abs(Math.ceil((currentDate - memorableDate) / (1000 * 60 * 60 * 24)));
+        document.getElementById('daysSinceMemorableDate').textContent = "Дней с памятной даты: " + daysSinceMemorableDate;
+    }
+
+    // Вызываем функцию для отображения текущей даты при загрузке страницы
+    displayCurrentDate();
+</script>
+<a href="index.html" class="return-button">Вернуться на главную</a>
+</body>
+</html>

@@ -1,0 +1,60 @@
+.highlighted {
+    color: red;
+}
+
+body {
+    font: 12pt Arial, Helvetica, sans-serif; /* Шрифт на веб-странице */
+    background: #847f19; /* Цвет фона */
+}
+h2 {
+    font-size: 1.1em; /* Размер шрифта */
+    color: #58424d; /* Цвет текста */
+    margin-top: 0; /* Отступ сверху */
+}
+#container {
+    width: 800px; /* Ширина слоя */
+    margin: 0 auto; /* Выравнивание по центру */
+    background: #f0f0f0; /* Цвет фона левой колонки */
+}
+#header {
+    font-size: 2.2em; /* Размер текста */
+    text-align: center; /* Выравнивание по центру */
+    padding: 15px; /* Отступы вокруг текста */
+    background: #6c7270; /* Цвет фона шапки */
+    color: rgb(219, 219, 189); /* Цвет текста */
+}
+#sidebar {
+    margin-top: 10px;
+    width: 800px; /* Ширина слоя */
+    padding: 0 10px; /* Отступы вокруг текста */
+    float: left; /* Обтекание по правому краю */
+}
+#content {
+    margin-left: 130px; /* Отступ слева */
+    padding: 10px; /* Поля вокруг текста */
+    background: #480303; /* Цвет фона правой колонки */
+}
+#footer {
+    background: #6c7270; /* Цвет фона подвала */
+    color: #ddd8d8; /* Цвет текста */
+    padding: 5px; /* Отступы вокруг текста */
+    clear: left; /* Отменяем действие float */
+}
+
+.photo {
+ background: #d9dabb; /* Цвет фона */
+ width: 240px; /* Ширина */
+ height: 295px;
+ margin: 0 10px 10px 0; /* Отступы */
+ padding: 10px 0; /* Поля сверху и снизу */
+ text-align: center; /* Выравнивание по центру */
+ display: inline-block; /* Строчно-блочный элемент */
+}
+ .photo img {
+ border: 2px solid #8b8e4b; /* Параметры рамки */
+ width: 220px; /* Ширина */
+ height: 290px;
+}
+ .photo p {
+ margin: 0; /* Отступы */
+}

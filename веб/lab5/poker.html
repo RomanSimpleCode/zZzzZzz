@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карты</title>
+    <link rel="stylesheet" href="poker.css">
+</head>
+<body>
+    <label for="rank">Номинал:</label>
+    <select id="rank">
+        <option value="двойка">Двойка</option>
+        <option value="тройка">Тройка</option>
+        <option value="четверка">Четверка</option>
+        <option value="пятерка">Пятерка</option>
+        <option value="шестерка">Шестерка</option>
+        <option value="семерка">Семерка</option>
+        <option value="восьмерка">Восьмерка</option>
+        <option value="девятка">Девятка</option>
+        <option value="десятка">Десятка</option>
+        <option value="валет">Валет</option>
+        <option value="дама">Дама</option>
+        <option value="король">Король</option>
+        <option value="туз">Туз</option>
+    </select>
+    <label for="suit">Масть:</label>
+    <select id="suit">
+        <option value="пики">Пики</option>
+        <option value="черви">Черви</option>
+        <option value="бубны">Бубны</option>
+        <option value="трефы">Трефы</option>
+    </select>
+    <button onclick="addCard()">Добавить карту</button>
+    <button onclick="clearHand()">Очистить руку</button>
+    <button onclick="determineHandType()">Проверить</button>
+    <ul id="handList"></ul>
+    <p id="task2Res"></p>
+    <a href="index.html" class="graphic-button">К графику</a>
+    <script src="poker.js"></script>
+</body>
+</html>

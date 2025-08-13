@@ -1,0 +1,3 @@
+David Dido;10;10;10;10;0
+Pit Gosa;10;10;10;10;0
+Verb Nerko;10;10;10;10;0

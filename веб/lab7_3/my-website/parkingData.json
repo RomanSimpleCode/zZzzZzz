@@ -1,0 +1,14 @@
+[
+	{
+		"plate": "ABC123",
+		"parkingSpace": "A1",
+		"date": "2024-05-30",
+		"ownerName": "John Doe"
+	},
+	{
+		"plate": "XYZ789",
+		"parkingSpace": "B2",
+		"date": "2024-05-29",
+		"ownerName": "Jane Smith"
+	}
+]

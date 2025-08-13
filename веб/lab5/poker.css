@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+#input-container {
+    margin-bottom: 20px;
+}
+
+.card-selection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.suit-select, .value-select {
+    padding: 5px;
+    font-size: 16px;
+    margin: 0 5px;
+}
+
+#deal-button {
+    padding: 5px 10px;
+    font-size: 16px;
+}
+
+#card-table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    width: 40px;
+    height: 60px;
+    margin: 5px;
+}
+
+/* Стили для кнопок */
+button {
+    padding: 5px 10px; /* Задаем отступы вокруг текста кнопки */
+    font-size: 16px; /* Задаем размер шрифта */
+    margin-right: 10px; /* Добавляем небольшой отступ между кнопками */
+}
+
+#straight-flush-button {
+    /* Применяем стили только для кнопки "П.3" */
+    width: auto; /* Устанавливаем ширину кнопки в зависимости от содержимого */
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.graphic-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.graphic-button:hover {
+    background-color: #45a049;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Арифметические операции</title>
+<script>
+function performOperation() {
+    var x = parseFloat(document.getElementById('number1').value);
+    var y = parseFloat(document.getElementById('number2').value);
+    var operation = document.getElementById('operation').value;
+    var result;
+
+    switch(operation) {
+        case '+':
+            result = x + y;
+            break;
+        case '-':
+            result = x - y;
+            break;
+        case '*':
+            result = x * y;
+            break;
+        case '/':
+            if(y === 0) {
+                alert('Ошибка: Деление на ноль!');
+                return;
+            } else {
+                result = x / y;
+            }
+            break;
+        default:
+            alert('Ошибка: Неверный знак операции!');
+            return;
+    }
+
+    alert('Результат: ' + result);
+}
+</script>
+</head>
+<body>
+
+<h2>Введите два числа и выберите операцию</h2>
+
+<input type="number" id="number1" placeholder="Введите первое число">
+<input type="number" id="number2" placeholder="Введите второе число">
+
+<select id="operation">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+</select>
+
+<button onclick="performOperation()">Выполнить операцию</button>
+
+</body>
+</html>

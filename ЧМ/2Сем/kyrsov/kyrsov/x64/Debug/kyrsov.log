@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\kyrsov\kyrsov\Source.cpp(9,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\kyrsov\kyrsov\Source.cpp(20,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  kyrsov.vcxproj -> C:\Users\speci\OneDrive\Рабочий стол\Чимленные методы\second term\kyrsov\x64\Debug\kyrsov.exe
